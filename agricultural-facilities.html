@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Agricultural Facilities | BMH Construction Ltd.</title>
-<meta name="description" content="Agricultural buildings from BMH Construction Ltd. Poultry barns, manure and machine shed storage, horse and dairy barns.">
+<meta name="description" content="Agricultural buildings from BMH Construction Ltd. Poultry and turkey barns, storage, horse and dairy barns, plus renovations and upgrades.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://YOUR-DOMAIN/agricultural-facilities.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BMH Construction Ltd.">
 <meta property="og:title" content="Agricultural Facilities | BMH Construction Ltd.">
-<meta property="og:description" content="Agricultural buildings from BMH Construction Ltd. Poultry barns, manure and machine shed storage, horse and dairy barns.">
+<meta property="og:description" content="Agricultural buildings from BMH Construction Ltd. Poultry and turkey barns, storage, horse and dairy barns, plus renovations and upgrades.">
 <meta property="og:url" content="https://YOUR-DOMAIN/agricultural-facilities.html">
 <meta property="og:image" content="https://YOUR-DOMAIN/bruce-and-son.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
   {
    "@type": "Service",
    "name": "Agricultural facilities",
-   "description": "From the ground up, BMH has vast experience in poultry facilities, including broiler, breeder, layer and pullet barns. We also build manure and machine shed storage, as well as horse and dairy barns.",
+   "description": "From the ground up, BMH has vast experience in poultry facilities, including broiler, breeder, layer and pullet barns. We also build manure and machine shed storage, as well as horse, dairy and turkey barns, and we renovate and upgrade existing ones.",
    "url": "https://YOUR-DOMAIN/agricultural-facilities.html",
    "provider": {
     "@id": "https://YOUR-DOMAIN/#business"
@@ -201,6 +201,19 @@ footer b{color:#fff;letter-spacing:.06em}
 @media (max-height:500px){.nav{position:static}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+.gal-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.ph{position:relative;margin:0;aspect-ratio:4/3;overflow:hidden;background:#ECE8DC repeating-linear-gradient(45deg,transparent 0 14px,rgba(0,0,0,.035) 14px 28px);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;grid-column:span 2}
+.ph:nth-child(-n+2){grid-column:span 3}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph span{font-size:14px;font-weight:600;color:var(--g);letter-spacing:.08em;text-transform:uppercase;padding:0 12px;text-align:center}
+button.ph{padding:0;font:inherit;color:inherit;cursor:pointer}
+button.ph:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+@media (max-width:640px){
+  .gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ph,.ph:nth-child(-n+2){grid-column:span 1}
+  .ph:first-child{grid-column:span 2}
+}
+
 .crumb{font-size:15px;font-weight:600;color:var(--g)}
 .crumb a{border-bottom:2px solid var(--y)}
 .svc-head{background:var(--o);border-bottom:1px solid var(--line)}
@@ -225,6 +238,11 @@ footer b{color:#fff;letter-spacing:.06em}
   .ph,.ph:nth-child(-n+2){grid-column:span 1}
   .ph:first-child{grid-column:span 2}
 }
+
+.subcat{margin-top:40px;background:var(--o);border-left:6px solid var(--y);padding:28px 32px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.subcat h3{font-size:24px;font-weight:800}
+.subcat p{font-size:16px;line-height:1.6;color:var(--g);margin-top:6px}
+.subcat div{min-width:0;flex:1 1 320px}
 </style>
 </head>
 <body>
@@ -238,6 +256,7 @@ footer b{color:#fff;letter-spacing:.06em}
       <a class="hide-s" href="index.html#work">Our work</a>
       <a class="hide-s" href="index.html#about">About</a>
       <a class="hide-s" href="index.html#process">How we work</a>
+      <a class="hide-s" href="index.html#gallery">Gallery</a>
       <a class="btn btn-k" href="tel:+16042021120" aria-label="Call 604-202-1120"><span class="long">Call 604-202-1120</span><span class="short">Call now</span></a>
     </nav>
   </div>
@@ -250,7 +269,7 @@ footer b{color:#fff;letter-spacing:.06em}
     <p class="crumb"><a href="index.html#services">&larr; All services</a></p>
     <span class="eyebrow" style="color:var(--g)">Our services</span>
     <h1>Agricultural Facilities</h1>
-    <p class="lead">From the ground up, BMH has vast experience in poultry facilities, including broiler, breeder, layer and pullet barns. We also build manure and machine shed storage, as well as horse and dairy barns.</p>
+    <p class="lead">From the ground up, BMH has vast experience in poultry facilities, including broiler, breeder, layer and pullet barns. We also build manure and machine shed storage, as well as horse, dairy and turkey barns, and we renovate and upgrade existing ones.</p>
     <ul class="chips" aria-label="What this covers">
       <li>Broiler barns</li>
       <li>Breeder barns</li>
@@ -260,6 +279,11 @@ footer b{color:#fff;letter-spacing:.06em}
       <li>Machine sheds</li>
       <li>Horse barns</li>
       <li>Dairy barns</li>
+      <li>Turkey barns</li>
+      <li>Renovations including broiler and layer additions</li>
+      <li>Cooler room expansions</li>
+      <li>Ventilation and energy efficiency upgrades</li>
+      <li>Structural upgrades</li>
     </ul>
     <div class="cta-row">
       <a class="btn btn-y" href="tel:+16042021120">Call 604-202-1120</a>
@@ -281,6 +305,10 @@ footer b{color:#fff;letter-spacing:.06em}
       <figure class="ph"><span>Photo 4</span><img src="images/agricultural-facilities/4.jpg" alt="Agricultural Facilities project photo 4" loading="lazy" decoding="async" onerror="this.remove()"></figure>
       <figure class="ph"><span>Photo 5</span><img src="images/agricultural-facilities/5.jpg" alt="Agricultural Facilities project photo 5" loading="lazy" decoding="async" onerror="this.remove()"></figure>
     </div>
+    <div class="subcat">
+      <div><h3>Layer Facilities</h3><p>Our layer barns have their own photo page.</p></div>
+      <a class="btn btn-k" href="layer-facilities.html">See layer facility photos &rarr;</a>
+    </div>
   </div>
 </section>
 
@@ -292,7 +320,7 @@ footer b{color:#fff;letter-spacing:.06em}
     </div>
     <div class="others">
       <a href="residential.html">Residential</a>
-      <a href="commercial.html">Commercial</a>
+      <a href="shops.html">Shops</a>
       <a href="general-contracting.html">General Contracting</a>
     </div>
   </div>
@@ -301,7 +329,7 @@ footer b{color:#fff;letter-spacing:.06em}
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-text">
-      <h2>Have a project in mind? Give us a call.</h2>
+      <h2>Call us about your next project.</h2>
       <p>Talk directly with the owners about your drawings, permit or build.</p>
     </div>
     <div class="person">

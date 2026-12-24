@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BMH Construction Ltd. | Drawings, Permits and General Contracting</title>
-<meta name="description" content="BMH Construction Ltd. is a father-and-son general contractor, building since 1980. Drawings, permit applications, agricultural, residential and commercial projects. Call Bruce Hoschka at 604-202-1120.">
+<meta name="description" content="BMH Construction Ltd. is a father-and-son general contractor, building since 1980. Drawings, permit applications, agricultural, residential and shop projects. Call Bruce Hoschka at 604-202-1120.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#111111">
 <link rel="canonical" href="https://YOUR-DOMAIN/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BMH Construction Ltd.">
 <meta property="og:title" content="BMH Construction Ltd. | Two generations of hands-on building">
-<meta property="og:description" content="Drawings, permits and general contracting for agricultural, residential and commercial projects since 1980.">
+<meta property="og:description" content="Drawings, permits and general contracting for agricultural, residential and shop projects since 1980.">
 <meta property="og:url" content="https://YOUR-DOMAIN/">
 <meta property="og:image" content="https://YOUR-DOMAIN/bruce-and-son.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
    "url": "https://YOUR-DOMAIN/",
    "logo": "https://YOUR-DOMAIN/logo.png",
    "image": "https://YOUR-DOMAIN/bruce-and-son.jpg",
-   "description": "Father-and-son general contractor founded in 1980. Drawings, permit applications, agricultural facilities, residential and commercial construction.",
+   "description": "Father-and-son general contractor founded in 1980. Drawings, permit applications, agricultural facilities, residential and shop construction.",
    "telephone": "+1-604-202-1120",
    "email": "Bmh@telus.net",
    "foundingDate": "1980",
@@ -43,7 +43,7 @@
     "Permit applications",
     "Agricultural facilities",
     "Residential construction",
-    "Commercial construction",
+    "Shop construction",
     "General contracting"
    ],
    "contactPoint": {
@@ -89,7 +89,7 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Commercial construction"
+       "name": "Shop construction"
       }
      },
      {
@@ -262,6 +262,19 @@ footer b{color:#fff;letter-spacing:.06em}
 @media (max-width:400px){.long{display:none}.short{display:inline}}
 @media (max-height:500px){.nav{position:static}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.gal-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.ph{position:relative;margin:0;aspect-ratio:4/3;overflow:hidden;background:#ECE8DC repeating-linear-gradient(45deg,transparent 0 14px,rgba(0,0,0,.035) 14px 28px);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;grid-column:span 2}
+.ph:nth-child(-n+2){grid-column:span 3}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph span{font-size:14px;font-weight:600;color:var(--g);letter-spacing:.08em;text-transform:uppercase;padding:0 12px;text-align:center}
+button.ph{padding:0;font:inherit;color:inherit;cursor:pointer}
+button.ph:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+@media (max-width:640px){
+  .gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ph,.ph:nth-child(-n+2){grid-column:span 1}
+  .ph:first-child{grid-column:span 2}
+}
 </style>
 </head>
 <body>
@@ -275,6 +288,7 @@ footer b{color:#fff;letter-spacing:.06em}
       <a class="hide-s" href="#work">Our work</a>
       <a class="hide-s" href="#about">About</a>
       <a class="hide-s" href="#process">How we work</a>
+      <a class="hide-s" href="#gallery">Gallery</a>
       <a class="btn btn-k" href="tel:+16042021120" aria-label="Call 604-202-1120"><span class="long">Call 604-202-1120</span><span class="short">Call now</span></a>
     </nav>
   </div>
@@ -287,7 +301,7 @@ footer b{color:#fff;letter-spacing:.06em}
     <div class="hero-text">
       <span class="eyebrow">BMH Construction Ltd. | Since 1980</span>
       <h1>Two generations of <span>hands-on building.</span></h1>
-      <p>Drawings, permits and construction for agricultural, residential and commercial projects, led on site by the owners.</p>
+      <p>Drawings, permits and construction for agricultural, residential and shop projects, led on site by the owners.</p>
       <div class="cta">
         <a class="btn btn-y" href="tel:+16042021120">Call Bruce: 604-202-1120</a>
         <a class="btn btn-o" href="#services">Our services</a>
@@ -362,10 +376,10 @@ footer b{color:#fff;letter-spacing:.06em}
         <p>New homes and custom builds, with the owners involved at every stage.</p>
         <span class="more">View details &rarr;</span>
       </a>
-      <a class="card" href="commercial.html">
+      <a class="card" href="shops.html">
         <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-2v18"/><path d="M12 9l8 2v10"/><path d="M3 21h18"/><path d="M8 9h1M8 13h1M8 17h1"/></svg></div>
-        <h3>Commercial</h3>
-        <p>Commercial buildings delivered with strict job-site safety and clear communication.</p>
+        <h3>Shops</h3>
+        <p>Custom shops built with strict job-site safety and clear communication.</p>
         <span class="more">View details &rarr;</span>
       </a>
       <a class="card" href="general-contracting.html">
@@ -410,10 +424,26 @@ footer b{color:#fff;letter-spacing:.06em}
   </div>
 </section>
 
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Gallery</span>
+      <h2>More from our job sites</h2>
+    </div>
+    <div class="gal-grid" id="gal">
+      <button type="button" class="ph gtile" data-cap="" aria-label="Enlarge gallery photo 1"><span>Photo 1</span><img src="images/gallery/1.jpg" alt="BMH Construction job site, gallery photo 1" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" data-cap="" aria-label="Enlarge gallery photo 2"><span>Photo 2</span><img src="images/gallery/2.jpg" alt="BMH Construction job site, gallery photo 2" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" data-cap="" aria-label="Enlarge gallery photo 3"><span>Photo 3</span><img src="images/gallery/3.jpg" alt="BMH Construction job site, gallery photo 3" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" data-cap="" aria-label="Enlarge gallery photo 4"><span>Photo 4</span><img src="images/gallery/4.jpg" alt="BMH Construction job site, gallery photo 4" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" data-cap="" aria-label="Enlarge gallery photo 5"><span>Photo 5</span><img src="images/gallery/5.jpg" alt="BMH Construction job site, gallery photo 5" loading="lazy" decoding="async" onerror="this.remove()"></button>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-text">
-      <h2>Have a project in mind? Give us a call.</h2>
+      <h2>Call us about your next project.</h2>
       <p>Talk directly with the owners about your drawings, permit or build.</p>
     </div>
     <div class="person">
@@ -464,14 +494,20 @@ footer b{color:#fff;letter-spacing:.06em}
     pb.setAttribute('aria-pressed', p?'true':'false');
     pb.textContent=p?'Play motion':'Pause motion';
   });
+  var gal=Array.prototype.slice.call(document.querySelectorAll('#gal .gtile')), list=tiles;
+  function live(l){ return l.filter(function(t){return t.querySelector('img');}); }
   function show(i){
-    idx=(i+n)%n;
-    var t=tiles[idx], im=t.querySelector('img');
+    var L=list.length; idx=(i+L)%L;
+    var t=list[idx], im=t.querySelector('img');
     img.src=im.getAttribute('src'); img.alt=im.getAttribute('alt'); cap.textContent=t.getAttribute('data-cap')||'';
   }
-  function open(i){ last=document.activeElement; show(i); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }
+  function open(i,l){ list=l; last=document.activeElement; show(i); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }
   track.addEventListener('click', function(e){
-    var b=e.target.closest('.tile'); if(b) open(parseInt(b.dataset.i,10));
+    var b=e.target.closest('.tile'); if(b) open(parseInt(b.dataset.i,10), tiles);
+  });
+  document.getElementById('gal').addEventListener('click', function(e){
+    var b=e.target.closest('.gtile'); if(!b || !b.querySelector('img')) return;
+    var l=live(gal); open(l.indexOf(b), l);
   });
   document.getElementById('lbx').addEventListener('click', function(){dlg.close();});
   document.getElementById('lbp').addEventListener('click', function(){show(idx-1);});
