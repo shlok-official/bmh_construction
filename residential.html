@@ -293,11 +293,11 @@ button.ph:focus-visible{outline:3px solid var(--k);outline-offset:3px}
       <h2>Residential at BMH</h2>
     </div>
     <div class="gal-grid">
-      <figure class="ph"><span>Photo 1</span><img src="images/residential/1.jpg" alt="Residential project photo 1" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><span>Photo 2</span><img src="images/residential/2.jpg" alt="Residential project photo 2" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><span>Photo 3</span><img src="images/residential/3.jpg" alt="Residential project photo 3" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><span>Photo 4</span><img src="images/residential/4.jpg" alt="Residential project photo 4" loading="lazy" decoding="async" onerror="this.remove()"></figure>
-      <figure class="ph"><span>Photo 5</span><img src="images/residential/5.jpg" alt="Residential project photo 5" loading="lazy" decoding="async" onerror="this.remove()"></figure>
+      <button type="button" class="ph gtile" aria-label="Enlarge photo 1"><span>Photo 1</span><img src="images/residential/1.jpg" alt="Residential project photo 1" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" aria-label="Enlarge photo 2"><span>Photo 2</span><img src="images/residential/2.jpg" alt="Residential project photo 2" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" aria-label="Enlarge photo 3"><span>Photo 3</span><img src="images/residential/3.jpg" alt="Residential project photo 3" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" aria-label="Enlarge photo 4"><span>Photo 4</span><img src="images/residential/4.jpg" alt="Residential project photo 4" loading="lazy" decoding="async" onerror="this.remove()"></button>
+      <button type="button" class="ph gtile" aria-label="Enlarge photo 5"><span>Photo 5</span><img src="images/residential/5.jpg" alt="Residential project photo 5" loading="lazy" decoding="async" onerror="this.remove()"></button>
     </div>
   </div>
 </section>
@@ -333,11 +333,52 @@ button.ph:focus-visible{outline:3px solid var(--k);outline-offset:3px}
 
 </main>
 
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <div class="lb-in" id="lbin">
+    <img id="lbimg" src="" alt="">
+    <p class="lb-cap" id="lbcap"></p>
+  </div>
+  <button type="button" class="lb-btn lb-x" id="lbx" aria-label="Close photo">&times;</button>
+  <button type="button" class="lb-btn lb-p" id="lbp" aria-label="Previous photo">&#8249;</button>
+  <button type="button" class="lb-btn lb-n" id="lbn" aria-label="Next photo">&#8250;</button>
+</dialog>
+
 <footer>
   <div class="wrap">
     <b>BMH CONSTRUCTION LTD.</b>
     <span>&copy; BMH Construction Ltd. All rights reserved.</span>
   </div>
 </footer>
+<script>
+(function(){
+  var tiles=Array.prototype.slice.call(document.querySelectorAll('.gal-grid .gtile'));
+  var dlg=document.getElementById('lb'), img=document.getElementById('lbimg'), cap=document.getElementById('lbcap');
+  var prev=document.getElementById('lbp'), next=document.getElementById('lbn');
+  var list=[], idx=0, last=null;
+  function show(i){
+    var L=list.length; idx=(i+L)%L;
+    var im=list[idx].querySelector('img');
+    img.src=im.getAttribute('src'); img.alt=im.getAttribute('alt'); cap.textContent='';
+  }
+  tiles.forEach(function(t){
+    t.addEventListener('click', function(){
+      if(!t.querySelector('img')) return;
+      list=tiles.filter(function(x){return x.querySelector('img');});
+      prev.style.display=next.style.display=list.length>1?'':'none';
+      last=document.activeElement; show(list.indexOf(t));
+      if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    });
+  });
+  document.getElementById('lbx').addEventListener('click', function(){dlg.close();});
+  prev.addEventListener('click', function(){show(idx-1);});
+  next.addEventListener('click', function(){show(idx+1);});
+  dlg.addEventListener('click', function(e){ if(e.target===dlg || e.target.id==='lbin') dlg.close(); });
+  dlg.addEventListener('keydown', function(e){
+    if(e.key==='ArrowLeft') show(idx-1);
+    if(e.key==='ArrowRight') show(idx+1);
+  });
+  dlg.addEventListener('close', function(){ if(last&&last.focus) last.focus(); });
+})();
+</script>
 </body>
 </html>
