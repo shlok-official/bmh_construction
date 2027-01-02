@@ -1,13 +1,22 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KX7R9L37');</script>
-<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZXPMQQ7PDP"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-ZXPMQQ7PDP');
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');
+  if(!a) return;
+  var h=a.getAttribute('href')||'';
+  if(h.indexOf('tel:')===0) gtag('event','click_to_call',{link_url:h,transport_type:'beacon'});
+  else if(h.indexOf('mailto:')===0) gtag('event','email_click',{link_url:h,transport_type:'beacon'});
+});
+</script>
+<!-- End Google tag -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Join Us | BMH Construction Ltd.</title>
@@ -254,10 +263,6 @@ button.ph:focus-visible{outline:3px solid var(--k);outline-offset:3px}
 </style>
 </head>
 <body>
- <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX7R9L37"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
