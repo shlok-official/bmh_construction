@@ -19,4 +19,4 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
-Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://bmhconstruction.ca/sitemap.xml
